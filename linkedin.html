@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LinkedIn</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">
+    <svg viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="34" height="34" rx="4" fill="#0A66C2"/>
+      <path d="M8 13h4v13H8zM10 11.5a2 2 0 110-4 2 2 0 010 4zM15 13h3.8v1.8h.05C19.6 13.6 21.1 13 22.8 13c4.1 0 4.9 2.7 4.9 6.2V26h-4v-6c0-1.4 0-3.3-2-3.3-2 0-2.3 1.6-2.3 3.2V26H15V13z" fill="white"/>
+    </svg>
+  </div>
+  <div class="search-bar">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+    <input placeholder="Search" />
+  </div>
+  <div class="nav-links">
+    <button class="nav-item active">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.23 5.924l-3.197-2.293-8.42 8.42 8.42 8.42 3.197-2.294L14.85 12l7.38-6.076zM11.615 5.924L8.418 3.631 0 12l8.418 8.369 3.197-2.294L4.232 12l7.383-6.076z"/></svg>
+      Home
+    </button>
+    <button class="nav-item" style="position:relative">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      Network
+    </button>
+    <button class="nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      Jobs
+    </button>
+    <button class="nav-item" style="position:relative">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+      <span class="notif-dot">3</span>
+      Messaging
+    </button>
+    <button class="nav-item" style="position:relative">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+      <span class="notif-dot">5</span>
+      Notifications
+    </button>
+    <button class="nav-item">
+      <div style="width:24px;height:24px;border-radius:50%;background:#0a66c2;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;">JD</div>
+      Me ▾
+    </button>
+    <div style="width:1px;height:32px;background:var(--border);margin:0 4px;"></div>
+    <button class="nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      For Business ▾
+    </button>
+    <button class="btn-primary" style="font-size:13px; padding:5px 14px; border-radius:12px; background:#915907; white-space:nowrap;">Try Premium</button>
+  </div>
+</nav>
+
+<!-- MAIN LAYOUT -->
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="left-col">
+    <div class="card profile-card">
+      <div class="profile-banner"></div>
+      <div class="profile-avatar">JD<div class="online-dot"></div></div>
+      <div class="profile-name">James Donovan</div>
+      <div class="profile-title">Senior Product Designer · TechCorp</div>
+      <hr class="profile-divider"/>
+      <div class="profile-stat">
+        <span>Profile viewers</span><span>1,482</span>
+      </div>
+      <div class="profile-stat">
+        <span>Post impressions</span><span>3,241</span>
+      </div>
+      <hr class="profile-divider"/>
+      <div class="premium-box">
+        <p>Access exclusive tools with Premium</p>
+        <div class="premium-link">⭐ Try Premium for free</div>
+      </div>
+    </div>
+
+    <div class="card sidebar-card">
+      <div class="sidebar-title">Recent</div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon">🎨</div> Design Systems
+      </div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon">💡</div> Product Management
+      </div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon">🚀</div> Startups
+      </div>
+      <div class="sidebar-title" style="margin-top:8px;">Groups</div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon">👥</div> UX Nigeria Network
+      </div>
+      <div class="sidebar-item">
+        <div class="sidebar-icon">🌍</div> Africa Tech Hub
+      </div>
+      <div style="padding:8px 16px 12px;font-size:12px;color:var(--blue);font-weight:600;cursor:pointer;">Show more ▾</div>
+    </div>
+  </div>
+
+  <!-- FEED -->
+  <div class="feed-col">
+
+    <!-- Compose -->
+    <div class="card compose-box">
+      <div class="compose-row">
+        <div class="compose-avatar">JD</div>
+        <div class="compose-input">Start a post, try a video or an idea</div>
+      </div>
+      <div class="compose-actions">
+        <button class="compose-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#378fe9" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span style="color:#378fe9">Photo</span>
+        </button>
+        <button class="compose-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5f9b41" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          <span style="color:#5f9b41">Video</span>
+        </button>
+        <button class="compose-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e06847" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <span style="color:#e06847">Write article</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Post 1 -->
+    <div class="card" style="margin-top:8px;">
+      <div class="post-header">
+        <div class="post-avatar" style="background:#7f77dd;">AO</div>
+        <div class="post-meta">
+          <div class="post-name">Amaka Okonkwo</div>
+          <div class="post-sub">Head of Product Design · Paystack &nbsp;•&nbsp; 2nd</div>
+          <div class="post-sub">4h &nbsp;•&nbsp; 🌍</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button class="btn-secondary" style="font-size:12px;padding:4px 14px;">+ Follow</button>
+          <span class="post-more">···</span>
+        </div>
+      </div>
+      <div class="post-body">
+        Thrilled to share that our team just launched the new Design System at <span class="hashtag">#Paystack</span>! 🎉<br/><br/>
+        Six months of collaborative work, thousands of components, and countless iterations. Design systems aren't just about consistency — they're about velocity.<br/><br/>
+        Here's what we learned building at scale across Africa's fastest-growing fintech 👇<br/><br/>
+        <span class="hashtag">#DesignSystems</span> <span class="hashtag">#ProductDesign</span> <span class="hashtag">#Fintech</span>
+      </div>
+      <div class="post-image-placeholder" style="background:#eef3f8;">🎨</div>
+      <div class="post-stats">
+        <span><span class="post-reactions"><span class="reaction-icon">👍</span><span class="reaction-icon">❤️</span><span class="reaction-icon">🎉</span></span> &nbsp;2,814</span>
+        <span>148 comments · 92 reposts</span>
+      </div>
+      <div class="post-actions">
+        <button class="post-action" onclick="this.classList.toggle('liked')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+          Like
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Comment
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+          Repost
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Send
+        </button>
+      </div>
+    </div>
+
+    <!-- Post 2 -->
+    <div class="card" style="margin-top:8px;">
+      <div style="background:#f5f5f5;padding:8px 16px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--border);">
+        👥 <strong>Chidi Nwosu</strong> and 3 others reacted to this
+      </div>
+      <div class="post-header">
+        <div class="post-avatar" style="background:#1d9e75;">KA</div>
+        <div class="post-meta">
+          <div class="post-name">Kofi Asante</div>
+          <div class="post-sub">Engineering Manager · Google &nbsp;•&nbsp; 3rd+</div>
+          <div class="post-sub">1d &nbsp;•&nbsp; 🌍</div>
+        </div>
+        <span class="post-more">···</span>
+      </div>
+      <div class="post-body">
+        Hot take: The best engineers I've worked with are obsessively curious, not just technically skilled.<br/><br/>
+        Technical skill is learnable. Curiosity compounds.<br/><br/>
+        The engineers who asked "why does this work this way?" and "what if we tried this instead?" have consistently been the ones who shipped the most impactful things.<br/><br/>
+        Hire for curiosity. Teach the rest.<br/><br/>
+        <span class="hashtag">#Engineering</span> <span class="hashtag">#Tech</span> <span class="hashtag">#Leadership</span>
+      </div>
+      <div class="post-stats">
+        <span><span class="post-reactions"><span class="reaction-icon">💡</span><span class="reaction-icon">👍</span><span class="reaction-icon">❤️</span></span> &nbsp;11,402</span>
+        <span>834 comments · 1,291 reposts</span>
+      </div>
+      <div class="post-actions">
+        <button class="post-action liked">
+          <svg viewBox="0 0 24 24" fill="#0a66c2" stroke="#0a66c2" stroke-width="1.5"><path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3H14z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/></svg>
+          Like
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          Comment
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+          Repost
+        </button>
+        <button class="post-action">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Send
+        </button>
+      </div>
+    </div>
+
+    <!-- Post 3 - Job posting -->
+    <div class="card" style="margin-top:8px;">
+      <div class="post-header">
+        <div class="post-avatar" style="background:#0a66c2;border-radius:4px;">LI</div>
+        <div class="post-meta">
+          <div class="post-name">LinkedIn Jobs</div>
+          <div class="post-sub">New job matching your profile</div>
+          <div class="post-sub">Promoted</div>
+        </div>
+        <span class="post-more">···</span>
+      </div>
+      <div style="border:1px solid var(--border);border-radius:8px;margin:0 16px 12px;padding:14px;display:flex;gap:12px;align-items:flex-start;">
+        <div style="width:52px;height:52px;border-radius:8px;background:#eef3f8;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">🏢</div>
+        <div>
+          <div style="font-weight:700;font-size:14px;">Senior UX Designer</div>
+          <div style="font-size:13px;color:var(--muted);">Interswitch Group · Lagos, Nigeria</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px;">₦15M – ₦22M/yr &nbsp;•&nbsp; Hybrid &nbsp;•&nbsp; 42 applicants</div>
+          <div style="margin-top:10px;display:flex;gap:8px;">
+            <button class="btn-primary" style="font-size:12px;padding:5px 16px;">Easy Apply</button>
+            <button class="btn-secondary" style="font-size:12px;padding:4px 16px;">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-col">
+    <div class="card news-card">
+      <div class="news-title">LinkedIn News</div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-headline">Nigeria tech ecosystem hits new high</div>
+          <div class="news-meta">1h ago &nbsp;•&nbsp; 4,821 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-headline">AI tools reshaping product design</div>
+          <div class="news-meta">3h ago &nbsp;•&nbsp; 12,440 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-headline">Remote work policies shifting in 2025</div>
+          <div class="news-meta">5h ago &nbsp;•&nbsp; 7,103 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-headline">Top skills hiring managers want now</div>
+          <div class="news-meta">8h ago &nbsp;•&nbsp; 9,218 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div class="news-content">
+          <div class="news-headline">Fintech funding surges across Africa</div>
+          <div class="news-meta">12h ago &nbsp;•&nbsp; 5,664 readers</div>
+        </div>
+      </div>
+      <div class="news-show-more">Show more <span>▾</span></div>
+    </div>
+
+    <div class="card pymk-card">
+      <div class="pymk-title">People you may know</div>
+      <div class="pymk-item">
+        <div class="pymk-avatar" style="background:#d85a30;">FN</div>
+        <div class="pymk-info">
+          <div class="pymk-name">Fatima Nwosu</div>
+          <div class="pymk-role">Product Manager at Flutterwave</div>
+        </div>
+        <button class="btn-secondary" style="font-size:11px;padding:4px 12px;white-space:nowrap;">Connect</button>
+      </div>
+      <div class="pymk-item">
+        <div class="pymk-avatar" style="background:#057642;">EB</div>
+        <div class="pymk-info">
+          <div class="pymk-name">Emeka Balogun</div>
+          <div class="pymk-role">Software Engineer at Microsoft</div>
+        </div>
+        <button class="btn-secondary" style="font-size:11px;padding:4px 12px;white-space:nowrap;">Connect</button>
+      </div>
+      <div class="pymk-item">
+        <div class="pymk-avatar" style="background:#915907;">ZA</div>
+        <div class="pymk-info">
+          <div class="pymk-name">Zainab Adeyemi</div>
+          <div class="pymk-role">Data Scientist at Access Bank</div>
+        </div>
+        <button class="btn-secondary" style="font-size:11px;padding:4px 12px;white-space:nowrap;">Connect</button>
+      </div>
+      <div style="padding:4px 16px 12px;font-size:12px;color:var(--blue);font-weight:600;cursor:pointer;">View all recommendations →</div>
+    </div>
+
+    <div class="card ad-card" style="margin-top:8px;">
+      <div class="ad-label">Ad &nbsp;•&nbsp; <span style="cursor:pointer;">Report this ad</span></div>
+      <div class="ad-content">
+        <div class="ad-logo">🎓</div>
+        <div class="ad-text">
+          <div class="ad-name">Coursera</div>
+          <p>Earn your Google UX Design Certificate online. Flexible, job-ready, beginner-friendly.</p>
+        </div>
+      </div>
+      <div class="ad-follow"><button class="btn-secondary" style="font-size:12px;padding:4px 16px;">+ Follow</button></div>
+    </div>
+
+    <div class="footer-links">
+      <span>About</span><span>Accessibility</span><span>Help Center</span>
+      <span>Privacy & Terms</span><span>Ad Choices</span><span>Advertising</span>
+      <span>Business Services ▾</span>
+      <div style="width:100%;margin-top:4px;">LinkedIn Corporation © 2025</div>
+    </div>
+  </div>
+
+</div>
+
+<script src="index.js">
+
+</script>
+</body>
+</html>
